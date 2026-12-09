@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatores de risco - ViaSegura</title>
+  <link rel="stylesheet" href="src/css/output.css">
+</head>
+<body class="min-h-screen flex flex-col bg-fundo text-gray-900">
+
+  <header class="bg-principal text-white">
+    <div class="max-w-4xl mx-auto p-4 flex flex-wrap items-center justify-between gap-2">
+      <a href="index.html" class="text-2xl font-bold">VIASEGURA</a>
+      <button onclick="abrirMenu()" class="md:hidden border border-white rounded px-3 py-1">Menu</button>
+      <nav id="menu" class="hidden md:flex flex-col md:flex-row w-full md:w-auto">
+        <a href="index.html" class="px-3 py-1 rounded hover:bg-white/20">Início</a><a href="riscos.html" class="px-3 py-1 rounded hover:bg-white/20 underline">Fatores de risco</a><a href="guia.html" class="px-3 py-1 rounded hover:bg-white/20">Guia de segurança</a><a href="quiz.html" class="px-3 py-1 rounded hover:bg-white/20">Quiz</a><a href="sobre.html" class="px-3 py-1 rounded hover:bg-white/20">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl w-full mx-auto p-4 flex-1">
+    <h1 class="text-3xl font-bold mb-4">Fatores de risco</h1>
+    <div class="space-y-4">
+      <section class="bg-white rounded-xl p-4 border-t-4 border-destaque">
+        <h2 class="font-bold text-xl">Velocidade</h2>
+        <p>A distância para frear aumenta com o quadrado da velocidade. Se a velocidade dobra, o espaço para parar fica umas quatro vezes maior. Motociclistas e pedestres sofrem mais no impacto.</p>
+      </section>
+      <section class="bg-white rounded-xl p-4 border-t-4 border-destaque">
+        <h2 class="font-bold text-xl">Celular</h2>
+        <p>Mandar mensagem ou ver rede social tira os olhos, as mãos e a atenção da via. Só use o celular com o veículo parado.</p>
+      </section>
+      <section class="bg-white rounded-xl p-4 border-t-4 border-destaque">
+        <h2 class="font-bold text-xl">Álcool</h2>
+        <p>Até pouca bebida atrapalha a coordenação e o tempo de reação. Combine antes quem vai dirigir ou chame um aplicativo.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="bg-rodape text-center text-sm p-4">
+    <p>ViaSegura - Prevenção de sinistros no trânsito | ODS 3, Meta 3.6</p>
+    <p>Gustavo Ronald Barreto Herculano - UFFS Chapecó - 2026</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
